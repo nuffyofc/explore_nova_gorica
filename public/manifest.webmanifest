@@ -1,0 +1,1 @@
+{ "name": "Nova Gorica: walk and taxi", "short_name": "Nova Gorica", "start_url": "./", "display": "standalone", "background_color": "#faf6ee", "theme_color": "#faf6ee", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
