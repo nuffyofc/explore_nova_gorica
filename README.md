@@ -4,6 +4,8 @@ Walk through Nova Gorica in 3D, or let a taxi drive you to the sights. It runs i
 
 ## ▶ [Play now](https://nuffyofc.github.io/explore_nova_gorica/)
 
+## ▶ [Play the newer version 2](https://nuffyofc.github.io/explore_sloveniago2026/)
+
 ![Bevkov trg in the game](docs/bevkov-trg.jpg)
 
 | The taxi reaching Bevkov trg | Transalpina station square |
