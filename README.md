@@ -6,6 +6,21 @@ Walk through Nova Gorica in 3D, or let a taxi drive you to the sights. It runs i
 
 ## ▶ [Play the newer version 2](https://nuffyofc.github.io/explore_sloveniago2026/)
 
+![Flying around Eda center](docs/gifs/eda.gif)
+
+| Solkan bridge over the Soča | Gorizia castle |
+|---|---|
+| ![Solkan bridge](docs/gifs/bridge.gif) | ![Gorizia castle](docs/gifs/castle.gif) |
+| **Transalpina, one square in two countries** | **Day turns to night** |
+| ![Transalpina](docs/gifs/transalpina.gif) | ![Day to night](docs/gifs/day-to-night.gif) |
+
+### Gameplay shorts
+| Take a taxi | Two cities from above | Live at the top |
+|---|---|---|
+| [![Taxi short](docs/shorts/short-1-taxi.jpg)](https://github.com/nuffyofc/explore_sloveniago2026/blob/main/docs/shorts/short-1-taxi.mp4) | [![From above short](docs/shorts/short-2-from-above.jpg)](https://github.com/nuffyofc/explore_sloveniago2026/blob/main/docs/shorts/short-2-from-above.mp4) | [![Eda short](docs/shorts/short-3-live-at-the-top.jpg)](https://github.com/nuffyofc/explore_sloveniago2026/blob/main/docs/shorts/short-3-live-at-the-top.mp4) |
+
+The GIFs and shorts show the newer version 2. Click a picture to watch a short.
+
 ![Bevkov trg in the game](docs/bevkov-trg.jpg)
 
 | The taxi reaching Bevkov trg | Transalpina station square |
